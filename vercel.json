@@ -1,0 +1,16 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/kovovyroba-s2", "destination": "/kovovyroba", "permanent": true },
+    { "source": "/pristresky-pergoly-s8", "destination": "/pristresky-pergoly", "permanent": true },
+    { "source": "/pristresky-pro-automobily-carporty-s9", "destination": "/carporty", "permanent": true },
+    { "source": "/posuvne-brany-s39", "destination": "/posuvne-brany", "permanent": true },
+    { "source": "/brany-a-branky-s50", "destination": "/brany-branky", "permanent": true },
+    { "source": "/ploty-a-oploceni-s52", "destination": "/ploty", "permanent": true },
+    { "source": "/pristresky-a-mrize-na-popelnice-s53", "destination": "/pristresky-popelnice", "permanent": true },
+    { "source": "/vyroba-mrizi-s54", "destination": "/mrize", "permanent": true },
+    { "source": "/hlinikove-ploty-s64", "destination": "/hlinikove-ploty", "permanent": true },
+    { "source": "/o-nas-s6", "destination": "/o-nas", "permanent": true },
+    { "source": "/objednavka", "destination": "/poptavka", "permanent": true }
+  ]
+}
